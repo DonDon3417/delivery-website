@@ -1,16 +1,66 @@
-# React + Vite
+<img width="1884" height="965" alt="image" src="https://github.com/user-attachments/assets/22263db6-364c-45e2-952c-906b05292bbc" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🚚 Delivery Website
 
-Currently, two official plugins are available:
+Website dịch vụ giao hàng hiện đại, được xây dựng với React và Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Tính năng
 
-## React Compiler
+- 🏠 Trang chủ với hero section và price calculator
+- 📦 Theo dõi đơn hàng realtime
+- 💰 Bảng giá và gói dịch vụ
+- 🚗 Đăng ký tài xế đối tác
+- 🏪 Giải pháp cho người bán hàng
+- 💬 Testimonials và FAQ
+- 📱 Responsive design
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Công nghệ
 
-## Expanding the ESLint configuration
+- **React 19** - UI Framework
+- **Vite** - Build tool
+- **TailwindCSS** - Styling
+- **Framer Motion** - Animations
+- **React Router** - Routing
+- **Lucide React** - Icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Cài đặt
+
+```bash
+# Clone repository
+git clone https://github.com/DonDon3417/delivery-website.git
+cd delivery-website
+
+# Cài đặt dependencies
+npm install
+```
+
+## 🚀 Chạy dự án
+
+```bash
+# Development mode
+npm run dev
+
+# Build cho production
+npm run build
+
+# Preview bản build
+npm run preview
+
+# Lint code
+npm run lint
+```
+
+Dự án sẽ chạy tại: `http://localhost:5173`
+
+## 📁 Cấu trúc
+
+```
+src/
+├── components/
+│   ├── home/          # Components trang chủ
+│   └── layout/        # Header, Footer, ChatButton
+├── pages/             # Các trang
+├── styles/            # CSS files
+└── main.jsx           # Entry point
+```
+
